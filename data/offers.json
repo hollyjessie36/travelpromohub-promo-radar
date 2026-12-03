@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-02T01:18:51.487295+00:00",
+  "fetched_at": "2026-12-03T06:19:55.594918+00:00",
   "brand": "travelpromohub",
   "display": "TravelPromoHub",
   "currency": "USD",
   "locale": "en-US",
-  "review_date": "2026-12-02",
+  "review_date": "2026-12-03",
   "providers": [
     {
       "name": "Priceline",
@@ -48,7 +48,7 @@
           "official": "Save up to 25% on 5+ day rentals",
           "source": "https://www.avis.com/en/offers/us-offers",
           "verify": "verified",
-          "review_date": "2026-12-02"
+          "review_date": "2026-12-03"
         },
         {
           "offer": "$10 off on $175+ 3+ day rentals",
